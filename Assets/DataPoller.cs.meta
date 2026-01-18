@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 338e635ff933b094ebe26ce9bcaaa025
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bodyText: {instanceID: 0}
+  - titleText: {instanceID: 0}
+  - errorSixAnim: {fileID: 8498400492759140460, guid: e78ffb7e45c6bf040bc552299707b7fc, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
